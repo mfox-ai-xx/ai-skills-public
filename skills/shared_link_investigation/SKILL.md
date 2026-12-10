@@ -1,3 +1,8 @@
+---
+name: shared_link_investigation
+description: Investigate links and posts the user shares by reading the full content first and verifying claims against primary sources.
+---
+
 # Investigate Shared Links
 
 ## Read what was actually shared
