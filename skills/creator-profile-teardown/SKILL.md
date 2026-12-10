@@ -1,7 +1,6 @@
 ---
 name: creator-profile-teardown
 description: Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, format choices, audience reaction, and what can be copied or tested.
-allowed-tools: Bash, Read, Write, WebFetch
 
 version: 1.0.0
 author: ScrapeCreators
