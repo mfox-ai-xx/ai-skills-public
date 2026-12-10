@@ -1,7 +1,6 @@
 ---
 name: transcript-intelligence
 description: Use when the user wants to summarize, analyze, or repurpose transcripts from TikTok, Instagram, YouTube, Facebook, X/Twitter, LinkedIn, Rumble, or Reddit video posts. Extracts hooks, claims, quotes, content atoms, themes, and reusable scripts.
-allowed-tools: Bash, Read, Write, WebFetch
 
 version: 1.0.0
 author: ScrapeCreators
