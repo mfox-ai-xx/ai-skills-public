@@ -1,7 +1,6 @@
 ---
 name: competitor-social-research
 description: Use when the user wants to research competitors' social media strategy, compare brands or creators, find what content is working in a niche, identify content gaps, or produce a practical social strategy brief from public social data.
-allowed-tools: Bash, Read, Write, WebFetch
 
 version: 1.0.0
 author: ScrapeCreators
