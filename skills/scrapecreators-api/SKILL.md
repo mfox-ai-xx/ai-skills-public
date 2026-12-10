@@ -10,7 +10,6 @@ description: >-
   videos, reels, comments, transcripts, followers, ads, hashtags, trending
   content, or engagement metrics from any social platform. Also use when user
   mentions ScrapeCreators, social media API, ad library, or creator data.
-allowed-tools: Bash, Read, Write, WebFetch
 homepage: https://scrapecreators.com
 metadata:
   openclaw:
