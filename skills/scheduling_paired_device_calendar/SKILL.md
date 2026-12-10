@@ -1,3 +1,8 @@
+---
+name: scheduling_paired_device_calendar
+description: Schedule events on paired-device calendars such as iCloud Calendar, checking the device route before saying a write is impossible.
+---
+
 # Scheduling: Paired Device Calendars
 
 ## Check the paired device before saying a write is impossible
