@@ -1,7 +1,6 @@
 ---
 name: content-repurposing
 description: Use when the user wants to turn public social videos, transcripts, posts, or creator research into reusable content assets such as LinkedIn posts, X threads, short-form scripts, newsletters, blog outlines, carousels, or content calendars.
-allowed-tools: Bash, Read, Write, WebFetch
 
 version: 1.0.0
 author: ScrapeCreators
