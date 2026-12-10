@@ -1,3 +1,8 @@
+---
+name: x_post_fetch
+description: Read an X post's full text, author thread, replies and quotes without opening the browser.
+---
+
 # Read X Posts and Threads
 
 ## Choose the route
