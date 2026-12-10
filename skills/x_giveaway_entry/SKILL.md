@@ -1,3 +1,8 @@
+---
+name: x_giveaway_entry
+description: Enter X giveaway campaigns safely by verifying each candidate against its official post and pacing entries.
+---
+
 # Enter X Giveaway Campaigns Safely
 
 ## Verify each candidate against the official post
