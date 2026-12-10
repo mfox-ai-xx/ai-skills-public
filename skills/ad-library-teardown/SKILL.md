@@ -1,7 +1,6 @@
 ---
 name: ad-library-teardown
 description: Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, CTAs, video transcripts, landing page claims, and test ideas from public ads.
-allowed-tools: Bash, Read, Write, WebFetch
 
 version: 1.0.0
 author: ScrapeCreators
