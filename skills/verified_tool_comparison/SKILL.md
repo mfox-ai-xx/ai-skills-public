@@ -1,3 +1,8 @@
+---
+name: verified_tool_comparison
+description: Compare AI tools, apps and subscriptions on verified current terms and same-task evidence before recommending one.
+---
+
 # Compare Tools on Verified Terms
 
 ## Fix the comparison frame first
